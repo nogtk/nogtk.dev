@@ -16,14 +16,14 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "typescript": "^5.7.2",
-    "zenn-content-css": "0.5.14",
-    "zenn-embed-elements": "0.5.14",
-    "zenn-markdown-html": "patch:zenn-markdown-html@npm%3A0.5.4#~/.yarn/patches/zenn-markdown-html-npm-0.5.4-2b168be1af.patch"
+    "zenn-content-css": "0.5.20",
+    "zenn-embed-elements": "0.5.20",
+    "zenn-markdown-html": "patch:zenn-markdown-html@npm%3A0.5.20#~/.yarn/patches/zenn-markdown-html-npm-0.5.20.patch"
   },
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^24.0.0",
+    "@types/node": "^26.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "firebase-tools": "^15.0.0",
