@@ -13,7 +13,7 @@ RUN apk add bash make g++ && \
 
 RUN apk add python3
 
-RUN npm install --global corepack && corepack enable
+RUN npm install --global corepack@0.37.0 && corepack enable
 
 USER $USER_GID:$USER_UID
 

@@ -12,24 +12,24 @@
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
-    "next": "^16.0.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "typescript": "^5.7.2",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2",
     "zenn-content-css": "0.5.20",
     "zenn-embed-elements": "0.5.20",
     "zenn-markdown-html": "patch:zenn-markdown-html@npm%3A0.5.20#~/.yarn/patches/zenn-markdown-html-npm-0.5.20.patch"
   },
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",
-    "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^26.0.0",
-    "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0",
-    "firebase-tools": "^15.0.0",
-    "postcss": "^8.4.49",
-    "satori": "^0.47.0",
-    "tailwindcss": "^4.3.3"
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "firebase-tools": "^15.39.0",
+    "postcss": "^8.5.35",
+    "satori": "^0.64.3",
+    "tailwindcss": "^4.3.5"
   },
-  "packageManager": "yarn@4.18.1"
+  "packageManager": "yarn@4.19.0"
 }
