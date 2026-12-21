@@ -18,7 +18,7 @@ jobs:
       - name: Enable Corepack
         run: npm install --global corepack@0.37.0 && corepack enable
       - run: yarn install --immutable && yarn build
-      - uses: FirebaseExtended/action-hosting-deploy@v0.11.0
+      - uses: FirebaseExtended/action-hosting-deploy@v0.12.0
         with:
           repoToken: '${{ secrets.GITHUB_TOKEN }}'
           firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT_NOGTK_DEV }}'
