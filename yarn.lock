@@ -93,77 +93,100 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@google-cloud/cloud-sql-connector@npm:^1.3.3":
-  version: 1.8.5
-  resolution: "@google-cloud/cloud-sql-connector@npm:1.8.5"
+"@google-cloud/cloud-sql-connector@npm:^1.13.1":
+  version: 1.13.2
+  resolution: "@google-cloud/cloud-sql-connector@npm:1.13.2"
   dependencies:
-    "@googleapis/sqladmin": "npm:^31.1.0"
-    gaxios: "npm:^7.1.3"
-    google-auth-library: "npm:^10.5.0"
-    p-throttle: "npm:^7.0.0"
-  checksum: 10c0/2584065dfbe565ff83b89691f8136d105e8a5fbca078b11f37529087837839ff5f66f2b1db25df2eb5499a071800f57292f361c24e9c48e33b34922272846321
+    "@google-cloud/sql": "npm:^0.35.0"
+    "@googleapis/sqladmin": "npm:^43.0.0"
+    "@grpc/grpc-js": "npm:^1.14.7"
+    gaxios: "npm:^8.4.0"
+    google-auth-library: "npm:^11.4.1"
+    p-throttle: "npm:^8.1.1"
+  checksum: 10c0/c55f40abbf758bde950db989f93c71e0f5c95937c205ab7d985813981e375ee8c68d122a7f22c58dd21557e6b1d7a16b6fc47bf085e6cecf59e4e1d3ed862557
   languageName: node
   linkType: hard
 
-"@google-cloud/paginator@npm:^6.0.0":
-  version: 6.0.0
-  resolution: "@google-cloud/paginator@npm:6.0.0"
+"@google-cloud/paginator@npm:^7.2.0":
+  version: 7.3.0
+  resolution: "@google-cloud/paginator@npm:7.3.0"
   dependencies:
     extend: "npm:^3.0.2"
-  checksum: 10c0/d7049405a57cc9a2e78f0e606555ee112877246f17daea2f844e9cab723baf2ed367be6df56de8aa9f6dfbee5daa5d21ed1c8c9f00879c3ab4f0a7d366e7e9bc
+  checksum: 10c0/4de24bf14ce821d49b9b06cbdda078cc68f65d97facedae4ea1e18854826fa3b8afc5f89c154b3827eaa11f2a00abe36e150f38a135797722739e7d99560c78b
   languageName: node
   linkType: hard
 
-"@google-cloud/precise-date@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "@google-cloud/precise-date@npm:5.0.0"
-  checksum: 10c0/e2287e3e18fed97a9f886d834b08f20ae3e493666cb03a517557cc1010152b5cb8a0f050c0e4a941bac01d6252ec971775d0ede2a7a9da39c5a2f47dd145324d
+"@google-cloud/precise-date@npm:^6.2.0":
+  version: 6.3.0
+  resolution: "@google-cloud/precise-date@npm:6.3.0"
+  checksum: 10c0/31cb0f4da9d3a2c26082074c483aa193aacd44b0dbc05bcdc143c3a406bd5d95a72bc9c9d4a6494b9d48dc7ede91cd371358bcf1b646a9215c7e05d5b34f2bfa
   languageName: node
   linkType: hard
 
-"@google-cloud/projectify@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "@google-cloud/projectify@npm:5.0.0"
-  checksum: 10c0/0341e27ac686af11570a9e599daa1ada751d0975fbcd0d3ae9d4f9b98b1cbab536a8feb8cb6499d1a13c329dd4bd2935c15b3e7324d0c6dc7b70a7aeb0fee649
+"@google-cloud/projectify@npm:^6.2.0":
+  version: 6.3.0
+  resolution: "@google-cloud/projectify@npm:6.3.0"
+  checksum: 10c0/c414d2cfdb10e6028ffb5aa70cc19809703c88c4c23963dd9c1d9f9be01691f0298438583e568e906a44f31d14e950be23235390235803f150c285c2136c4537
   languageName: node
   linkType: hard
 
-"@google-cloud/promisify@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "@google-cloud/promisify@npm:5.0.0"
-  checksum: 10c0/b424aaf0e086a297832d941d4c4cd65739c0555d26f56d59a456061fed65438098b6e86feb85a78eb0a39bd8e22d23fe3b5ae8101151b2f03552eecb2e9c1755
+"@google-cloud/promisify@npm:^6.2.0":
+  version: 6.3.0
+  resolution: "@google-cloud/promisify@npm:6.3.0"
+  checksum: 10c0/e23c4f3fe186e76c257f6b5e45a13b7b1e215f6d5663fcfd87c9f4dbe2b78cbbf9090aebb7117c86d53c0a394b63c2af3421d2f4c64ccb944a5abac50ca55c2a
   languageName: node
   linkType: hard
 
-"@google-cloud/pubsub@npm:^5.2.0":
-  version: 5.2.1
-  resolution: "@google-cloud/pubsub@npm:5.2.1"
+"@google-cloud/pubsub-api@npm:^0.7.0":
+  version: 0.7.0
+  resolution: "@google-cloud/pubsub-api@npm:0.7.0"
   dependencies:
-    "@google-cloud/paginator": "npm:^6.0.0"
-    "@google-cloud/precise-date": "npm:^5.0.0"
-    "@google-cloud/projectify": "npm:^5.0.0"
-    "@google-cloud/promisify": "npm:^5.0.0"
+    google-gax: "npm:^6.0.0"
+  checksum: 10c0/c01d21770962a41c8a7e7557de87e2aa5d084a9fe5afc999269f66c09911d994ed4dc4da3be278aeb39bd6be50a9611987d804ae2cc5e4250dd9ae0dcb97db82
+  languageName: node
+  linkType: hard
+
+"@google-cloud/pubsub@npm:^6.4.1":
+  version: 6.5.2
+  resolution: "@google-cloud/pubsub@npm:6.5.2"
+  dependencies:
+    "@google-cloud/paginator": "npm:^7.2.0"
+    "@google-cloud/precise-date": "npm:^6.2.0"
+    "@google-cloud/projectify": "npm:^6.2.0"
+    "@google-cloud/promisify": "npm:^6.2.0"
+    "@google-cloud/pubsub-api": "npm:^0.7.0"
     "@opentelemetry/api": "npm:~1.9.0"
-    "@opentelemetry/core": "npm:^1.30.1"
-    "@opentelemetry/semantic-conventions": "npm:~1.34.0"
+    "@opentelemetry/core": "npm:^2.8.0"
+    "@opentelemetry/semantic-conventions": "npm:~1.39.0"
     arrify: "npm:^2.0.0"
     extend: "npm:^3.0.2"
-    google-auth-library: "npm:^10.5.0"
-    google-gax: "npm:^5.0.5"
+    google-auth-library: "npm:^11.3.1"
+    google-gax: "npm:^6.18.1"
+    google-logging-utils: "npm:^2.1.0"
     heap-js: "npm:^2.6.0"
     is-stream-ended: "npm:^0.1.4"
     lodash.snakecase: "npm:^4.1.1"
+    long: "npm:^5.3.1"
     p-defer: "npm:^3.0.0"
-  checksum: 10c0/3e0533667821a882827aa012ee675cd958a9c3edfd2d5a4db8a0d9645baf8bc1e1fc0ba14c9b7763617c792711da28f302d45c93b421b0bd3e864602a4b1cba7
+  checksum: 10c0/a1844f378160ec35e5e37f9fb8502ef397fd329d5a84091957bf8636faab672933646ae377db94d33000c29314d2b667efa88a73e9bc7e430bbf3fc5f55780fc
   languageName: node
   linkType: hard
 
-"@googleapis/sqladmin@npm:^31.1.0":
-  version: 31.1.0
-  resolution: "@googleapis/sqladmin@npm:31.1.0"
+"@google-cloud/sql@npm:^0.35.0":
+  version: 0.35.1
+  resolution: "@google-cloud/sql@npm:0.35.1"
   dependencies:
-    googleapis-common: "npm:^8.0.2-rc.0"
-  checksum: 10c0/2ad00d87508531a0934827f33b6e117656f2ef73268ba16cbcf7443812b13eda854d7ed002004a708bb4ec448bfa18810c1e6448e1aa4ad2ee41dda502565757
+    google-gax: "npm:^6.18.1"
+  checksum: 10c0/3db248ae74dd926bad416d14585fdc5c7624bdae9e8f4cabd342970867fb4867e783bb81f8cf711eec6c0b514f106741c2c5680f9063731757947aa47eacd265
+  languageName: node
+  linkType: hard
+
+"@googleapis/sqladmin@npm:^43.0.0":
+  version: 43.0.0
+  resolution: "@googleapis/sqladmin@npm:43.0.0"
+  dependencies:
+    googleapis-common: "npm:^9.0.0"
+  checksum: 10c0/166ae0981c9631844561103e9a2bc8a2e865dd855b90efd3f5a8670e6509d15c0fa454c14283d4e152bdfe50c0ca559e2c5d79dec4015f17800500f3c756fd0d
   languageName: node
   linkType: hard
 
@@ -174,6 +197,16 @@ __metadata:
     "@grpc/proto-loader": "npm:^0.8.0"
     "@js-sdsl/ordered-map": "npm:^4.4.2"
   checksum: 10c0/f41f06a311b93cca8c472d56e21387e0f7b57bb2337a91d15ea4279bac8ec4fa0de6bd0d881201229ab800c0f0c55277911ecb850e057f20a828d0ddd623551d
+  languageName: node
+  linkType: hard
+
+"@grpc/grpc-js@npm:^1.14.7":
+  version: 1.14.7
+  resolution: "@grpc/grpc-js@npm:1.14.7"
+  dependencies:
+    "@grpc/proto-loader": "npm:^0.8.0"
+    "@js-sdsl/ordered-map": "npm:^4.4.2"
+  checksum: 10c0/9f6dd28237edbd868f4aeb775f2c9f51a57b1b5ed35cc8dad36cd7b1c7d40010abe3bcba525035fea99dbbffa800a2ead88f57f08af2f623c0962861b68a059a
   languageName: node
   linkType: hard
 
@@ -706,19 +739,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/fs-minipass@npm:^4.0.0":
-  version: 4.0.1
-  resolution: "@isaacs/fs-minipass@npm:4.0.1"
-  dependencies:
-    minipass: "npm:^7.0.4"
-  checksum: 10c0/c25b6dc1598790d5b55c0947a9b7d111cfa92594db5296c3b907e2f533c033666f692a3939eadac17b1c7c40d362d0b0635dc874cbfe3e70db7c2b07cc97a5d2
-  languageName: node
-  linkType: hard
-
 "@isaacs/nonrecursive-glob-match@npm:^1.1.0":
   version: 1.1.0
   resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.0"
   checksum: 10c0/89f8535f3d8147649360de992f58fba2b0e97b687e18cdc16c5b34a6c52afff4f474d05c5a0b6411708614f368cf19c41b037d3a1c6c6821e02aee967d888e98
+  languageName: node
+  linkType: hard
+
+"@isaacs/nonrecursive-glob-match@npm:^1.1.8":
+  version: 1.1.9
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.9"
+  checksum: 10c0/4a1db545c06f23d07cfaf329c267cea1818f039096b869e5f85de978df7ebbc9eb59a268773586693f0b3c67330a3467e167277ccd7a178dabdcb3d4de5a54ba
   languageName: node
   linkType: hard
 
@@ -1012,6 +1043,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@opentelemetry/api@npm:^1.9.0":
+  version: 1.10.0
+  resolution: "@opentelemetry/api@npm:1.10.0"
+  checksum: 10c0/c666f89d882e2e3ea3780b4e419de3ba7e00a80bf334269c3c8507a5e2b4e453e2bc8368f6230f894d789b206c14dde313ea6f51fa7bc629f0eff8480b5d356b
+  languageName: node
+  linkType: hard
+
 "@opentelemetry/api@npm:~1.9.0":
   version: 1.9.0
   resolution: "@opentelemetry/api@npm:1.9.0"
@@ -1019,28 +1057,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@opentelemetry/core@npm:^1.30.1":
-  version: 1.30.1
-  resolution: "@opentelemetry/core@npm:1.30.1"
+"@opentelemetry/core@npm:^2.8.0":
+  version: 2.12.2
+  resolution: "@opentelemetry/core@npm:2.12.2"
   dependencies:
-    "@opentelemetry/semantic-conventions": "npm:1.28.0"
+    "@opentelemetry/semantic-conventions": "npm:^1.29.0"
   peerDependencies:
     "@opentelemetry/api": ">=1.0.0 <1.10.0"
-  checksum: 10c0/4c25ba50a6137c2ba9ca563fb269378f3c9ca6fd1b3f15dbb6eff78eebf5656f281997cbb7be8e51c01649fd6ad091083fcd8a42dd9b5dfac907dc06d7cfa092
+  checksum: 10c0/af85e318ace304679627edef497073c139af82d063f3cbbee32190170ddf465576937ea3ec70e8f74135cee42cfe0a9752352f4ae48044a88f3e83d5d90e989e
   languageName: node
   linkType: hard
 
-"@opentelemetry/semantic-conventions@npm:1.28.0":
-  version: 1.28.0
-  resolution: "@opentelemetry/semantic-conventions@npm:1.28.0"
-  checksum: 10c0/deb8a0f744198071e70fea27143cf7c9f7ecb7e4d7b619488c917834ea09b31543c1c2bcea4ec5f3cf68797f0ef3549609c14e859013d9376400ac1499c2b9cb
+"@opentelemetry/semantic-conventions@npm:^1.29.0":
+  version: 1.45.0
+  resolution: "@opentelemetry/semantic-conventions@npm:1.45.0"
+  checksum: 10c0/0b29d18a617f1eda2b57677f3363f856af6cdae68df2a24e958c17a4b0454ba3edc654e43b11dab102e624430557c69869af46521beaa39ae6c04f311bbd9390
   languageName: node
   linkType: hard
 
-"@opentelemetry/semantic-conventions@npm:~1.34.0":
-  version: 1.34.0
-  resolution: "@opentelemetry/semantic-conventions@npm:1.34.0"
-  checksum: 10c0/a51a32a5cf5c803bd2125a680d0abacbff632f3b255d0fe52379dac191114a0e8d72a34f9c46c5483ccfe91c4061c309f3cf61a19d11347e2a69779e82cfefd0
+"@opentelemetry/semantic-conventions@npm:~1.39.0":
+  version: 1.39.0
+  resolution: "@opentelemetry/semantic-conventions@npm:1.39.0"
+  checksum: 10c0/1a8cc16e83ccd80aeb910e78146e8cde8482ac45feb3693348eec5983d8ad254f977f2b61db76f043ab0fa6009a27df610a9cff286a217d6cd4c114216861d0f
   languageName: node
   linkType: hard
 
@@ -1561,6 +1599,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@types/connect@npm:^3.4.35":
+  version: 3.4.38
+  resolution: "@types/connect@npm:3.4.38"
+  dependencies:
+    "@types/node": "npm:*"
+  checksum: 10c0/2e1cdba2c410f25649e77856505cd60223250fa12dff7a503e492208dbfdd25f62859918f28aba95315251fd1f5e1ffbfca1e25e73037189ab85dd3f8d0a148c
+  languageName: node
+  linkType: hard
+
 "@types/hast@npm:^3.0.0, @types/hast@npm:^3.0.5":
   version: 3.0.5
   resolution: "@types/hast@npm:3.0.5"
@@ -1586,7 +1633,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:>=13.7.0, @types/node@npm:^26.6.12":
+"@types/node@npm:*, @types/node@npm:>=13.7.0, @types/node@npm:^26.6.12":
   version: 26.6.12
   resolution: "@types/node@npm:26.6.12"
   dependencies:
@@ -1817,7 +1864,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"agent-base@npm:^7.1.0, agent-base@npm:^7.1.2":
+"agent-base@npm:^7.1.2":
   version: 7.1.4
   resolution: "agent-base@npm:7.1.4"
   checksum: 10c0/c2c9ab7599692d594b6a161559ada307b7a624fa4c7b03e3afdb5a5e31cd0e53269115b620fcab024c5ac6a6f37fa5eb2e004f076ad30f5f7e6b8b671f7b35fe
@@ -1983,13 +2030,6 @@ __metadata:
   version: 2.0.1
   resolution: "arrify@npm:2.0.1"
   checksum: 10c0/3fb30b5e7c37abea1907a60b28a554d2f0fc088757ca9bf5b684786e583fdf14360721eb12575c1ce6f995282eab936712d3c4389122682eafab0e0b57f78dbb
-  languageName: node
-  linkType: hard
-
-"as-array@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "as-array@npm:2.0.0"
-  checksum: 10c0/8f7583187d401a6958452acc324104241ad11c385d9f1a995c769f0d3eab6e32277b5a37c3192d490b0729d9cfeb2f35e94efa6ba90dc7178f4c21d0cfede5c1
   languageName: node
   linkType: hard
 
@@ -2459,13 +2499,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chownr@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "chownr@npm:3.0.0"
-  checksum: 10c0/43925b87700f7e3893296c8e9c56cc58f926411cce3a6e5898136daaf08f08b9a8eb76d37d3267e707d0dcc17aed2e2ebdf5848c0c3ce95cf910a919935c1b10
-  languageName: node
-  linkType: hard
-
 "ci-info@npm:^2.0.0":
   version: 2.0.0
   resolution: "ci-info@npm:2.0.0"
@@ -2651,10 +2684,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"commander@npm:^10.0.0":
-  version: 10.0.1
-  resolution: "commander@npm:10.0.1"
-  checksum: 10c0/53f33d8927758a911094adadda4b2cbac111a5b377d8706700587650fd8f45b0bbe336de4b5c3fe47fd61f420a3d9bd452b6e0e6e5600a7e74d7bf0174f6efe3
+"commander@npm:^15.1.0":
+  version: 15.1.0
+  resolution: "commander@npm:15.1.0"
+  checksum: 10c0/dd1013291d3e8779c726313616fa23174abc962182d0894ac73017c55d8b1ffe4a72401d91a1173974050536576896dc5279db07d37f929dbad469a16a12c54e
   languageName: node
   linkType: hard
 
@@ -2959,7 +2992,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"debug@npm:4, debug@npm:^4.3.4, debug@npm:^4.3.6, debug@npm:^4.4.0, debug@npm:^4.4.3":
+"debug@npm:4, debug@npm:^4.3.6, debug@npm:^4.4.0, debug@npm:^4.4.3":
   version: 4.4.3
   resolution: "debug@npm:4.4.3"
   dependencies:
@@ -3692,14 +3725,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"firebase-tools@npm:^15.39.0":
-  version: 15.40.0
-  resolution: "firebase-tools@npm:15.40.0"
+"firebase-tools@npm:^16.0.0":
+  version: 16.0.1
+  resolution: "firebase-tools@npm:16.0.1"
   dependencies:
     "@electric-sql/pglite": "npm:^0.3.3"
     "@electric-sql/pglite-tools": "npm:^0.2.8"
-    "@google-cloud/cloud-sql-connector": "npm:^1.3.3"
-    "@google-cloud/pubsub": "npm:^5.2.0"
+    "@google-cloud/cloud-sql-connector": "npm:^1.13.1"
+    "@google-cloud/pubsub": "npm:^6.4.1"
     "@inquirer/prompts": "npm:^7.10.1"
     "@modelcontextprotocol/sdk": "npm:^1.32.2"
     abort-controller: "npm:^3.0.0"
@@ -3724,9 +3757,9 @@ __metadata:
     form-data: "npm:^4.0.1"
     fs-extra: "npm:^10.1.0"
     fuzzy: "npm:^0.1.3"
-    gaxios: "npm:^6.7.0"
+    gaxios: "npm:^8.3.3"
     glob: "npm:^14.0.6"
-    google-auth-library: "npm:^9.11.0"
+    google-auth-library: "npm:^11.3.4"
     ignore: "npm:^7.0.4"
     js-yaml: "npm:^4.2.0"
     jsonwebtoken: "npm:^9.0.2"
@@ -3750,8 +3783,8 @@ __metadata:
     sql-formatter: "npm:^15.3.0"
     stream-chain: "npm:^4.2.5"
     stream-json: "npm:^3.7.0"
-    superstatic: "npm:^10.0.0"
-    tar: "npm:^7.5.21"
+    superstatic: "npm:^12.0.0"
+    tar: "npm:^8.1.2"
     tcp-port-used: "npm:^1.0.2"
     tmp: "npm:^0.2.3"
     triple-beam: "npm:^1.3.0"
@@ -3764,7 +3797,7 @@ __metadata:
     zod: "npm:^4.0.0"
   bin:
     firebase: lib/bin/firebase.js
-  checksum: 10c0/4c729ad7cfc087a19518519e1694bad3c0a95e1eb9b421ccbc437b6f51394c91ca174afa7ba98d81cc9581e7b9f231a658ee0cb2771bbaa57692d85bc6fa9ac6
+  checksum: 10c0/36757fda8ccd95b696e3a1725fb759e6cfb1ef09cc7c3292e18f23244e7785d0c59d9d0678e74e76671f1081e4a921eddaacf39ef4d787b414dec64939bb0080
   languageName: node
   linkType: hard
 
@@ -3853,72 +3886,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"gaxios@npm:7.1.3":
-  version: 7.1.3
-  resolution: "gaxios@npm:7.1.3"
+"gaxios@npm:^8.3.1, gaxios@npm:^8.3.3, gaxios@npm:^8.4.0":
+  version: 8.4.0
+  resolution: "gaxios@npm:8.4.0"
   dependencies:
     extend: "npm:^3.0.2"
     https-proxy-agent: "npm:^7.0.1"
     node-fetch: "npm:^3.3.2"
-    rimraf: "npm:^5.0.1"
-  checksum: 10c0/a4a1cdf9a392c0c22e9734a40dca5a77a2903f505b939a50f1e68e312458b1289b7993d2f72d011426e89657cae77a3aa9fc62fb140e8ba90a1faa31fdbde4d2
+  checksum: 10c0/0c38905a8603baab51ae8ecd002e92f3f065760659b42542baaa4c06a29c6aa7b1ef60471ece5e808773c8253ba3df1ce7d067e5944ddbffa52297e41ff71e5b
   languageName: node
   linkType: hard
 
-"gaxios@npm:^6.0.0, gaxios@npm:^6.1.1, gaxios@npm:^6.7.0":
-  version: 6.7.1
-  resolution: "gaxios@npm:6.7.1"
+"gcp-metadata@npm:^9.2.1":
+  version: 9.3.0
+  resolution: "gcp-metadata@npm:9.3.0"
   dependencies:
-    extend: "npm:^3.0.2"
-    https-proxy-agent: "npm:^7.0.1"
-    is-stream: "npm:^2.0.0"
-    node-fetch: "npm:^2.6.9"
-    uuid: "npm:^9.0.1"
-  checksum: 10c0/53e92088470661c5bc493a1de29d05aff58b1f0009ec5e7903f730f892c3642a93e264e61904383741ccbab1ce6e519f12a985bba91e13527678b32ee6d7d3fd
-  languageName: node
-  linkType: hard
-
-"gaxios@npm:^7.0.0, gaxios@npm:^7.1.3, gaxios@npm:^7.1.4":
-  version: 7.3.1
-  resolution: "gaxios@npm:7.3.1"
-  dependencies:
-    extend: "npm:^3.0.2"
-    https-proxy-agent: "npm:^7.0.1"
-    node-fetch: "npm:^3.3.2"
-  checksum: 10c0/64719a771c5ffa631b33d18b144253596f69d98fa3123c3864f7b66947bb1406fb98a4690bd7e11c651d2ee3f57b60b23814cc4a7dbd62d043eab9fa3df60f96
-  languageName: node
-  linkType: hard
-
-"gcp-metadata@npm:8.1.2":
-  version: 8.1.2
-  resolution: "gcp-metadata@npm:8.1.2"
-  dependencies:
-    gaxios: "npm:^7.0.0"
-    google-logging-utils: "npm:^1.0.0"
+    gaxios: "npm:^8.3.1"
+    google-logging-utils: "npm:^2.1.0"
     json-bigint: "npm:^1.0.0"
-  checksum: 10c0/15a61231a9410dc11c2828d2c9fdc8b0a939f1af746195c44edc6f2ffea0acab52cef3a7b9828069a36fd5d68bda730f7328a415fe42a01258f6e249dfba6908
-  languageName: node
-  linkType: hard
-
-"gcp-metadata@npm:^6.1.0":
-  version: 6.1.1
-  resolution: "gcp-metadata@npm:6.1.1"
-  dependencies:
-    gaxios: "npm:^6.1.1"
-    google-logging-utils: "npm:^0.0.2"
-    json-bigint: "npm:^1.0.0"
-  checksum: 10c0/71f6ad4800aa622c246ceec3955014c0c78cdcfe025971f9558b9379f4019f5e65772763428ee8c3244fa81b8631977316eaa71a823493f82e5c44d7259ffac8
-  languageName: node
-  linkType: hard
-
-"gcp-metadata@npm:^8.0.0":
-  version: 8.1.4
-  resolution: "gcp-metadata@npm:8.1.4"
-  dependencies:
-    gaxios: "npm:7.1.3"
-    google-logging-utils: "npm:1.1.3"
-    json-bigint: "npm:^1.0.0"
-  checksum: 10c0/dffba44f5192d73c515f04fd9ce7da89e5d05403d75c93d308bb3909044721038eac581cd08652679eaf570b232c65fae8591ba06ec8370945e1ca94609ab8aa
+  checksum: 10c0/3d1784235a9f3dd57d10c6b27ca0124b179a7ac69eb1ff40a4b692a7c40d002faf85941b4d3555e95dc958b8a81efae938fa12df649fc0ac05b5b3a33a587282
   languageName: node
   linkType: hard
 
@@ -3967,25 +3953,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob-slash@npm:^1.0.0":
-  version: 1.0.0
-  resolution: "glob-slash@npm:1.0.0"
-  checksum: 10c0/ef39ce78883e8afc0cced9ec816a9323345eca0484ad143602bd44bca6379df6ea2544680c455cc4da1b24509c451a09bc860871c86142271c7ba3d06c1f8fc1
-  languageName: node
-  linkType: hard
-
-"glob-slasher@npm:^1.0.1":
-  version: 1.0.1
-  resolution: "glob-slasher@npm:1.0.1"
-  dependencies:
-    glob-slash: "npm:^1.0.0"
-    lodash.isobject: "npm:^2.4.1"
-    toxic: "npm:^1.0.0"
-  checksum: 10c0/9d83a388382a971da0945ac23d0d45b8da329d9397f548cfb37929b0d088788c54878685bb0d843ddab99941a122623efe0b329756340dddb6ee04dd4f0c77e9
-  languageName: node
-  linkType: hard
-
-"glob@npm:^10.0.0, glob@npm:^10.3.10, glob@npm:^10.3.7":
+"glob@npm:^10.0.0, glob@npm:^10.3.10":
   version: 10.5.0
   resolution: "glob@npm:10.5.0"
   dependencies:
@@ -4021,100 +3989,57 @@ __metadata:
   languageName: node
   linkType: hard
 
-"google-auth-library@npm:10.5.0":
-  version: 10.5.0
-  resolution: "google-auth-library@npm:10.5.0"
+"google-auth-library@npm:^11.3.1, google-auth-library@npm:^11.3.4, google-auth-library@npm:^11.4.1":
+  version: 11.4.1
+  resolution: "google-auth-library@npm:11.4.1"
   dependencies:
     base64-js: "npm:^1.3.0"
     ecdsa-sig-formatter: "npm:^1.0.11"
-    gaxios: "npm:^7.0.0"
-    gcp-metadata: "npm:^8.0.0"
-    google-logging-utils: "npm:^1.0.0"
-    gtoken: "npm:^8.0.0"
+    gaxios: "npm:^8.3.1"
+    gcp-metadata: "npm:^9.2.1"
+    google-logging-utils: "npm:^2.1.0"
     jws: "npm:^4.0.0"
-  checksum: 10c0/49d3931d20b1f4a4d075216bf5518e2b3396dcf441a8f1952611cf3b6080afb1261c3d32009609047ee4a1cc545269a74b4957e6bba9cce840581df309c4b145
+  checksum: 10c0/94d2fbb11a1d0fc9a9505e0216fec64c786593ea9294ae0f108781a4c8b7123ae3b7f1c95b14c5d501a9d566d59e24663ef96043aa631210d3a4f4e67a142a31
   languageName: node
   linkType: hard
 
-"google-auth-library@npm:^10.5.0":
-  version: 10.9.1
-  resolution: "google-auth-library@npm:10.9.1"
-  dependencies:
-    base64-js: "npm:^1.3.0"
-    ecdsa-sig-formatter: "npm:^1.0.11"
-    gaxios: "npm:^7.1.4"
-    gcp-metadata: "npm:8.1.2"
-    google-logging-utils: "npm:1.1.3"
-    jws: "npm:^4.0.0"
-  checksum: 10c0/46babe840d295ad94044bdba763bd41b10dc50d60f00e3e7b441465db171dc54c8f33ba44212db40e84aba3a72c23d642fa5a807e778e60049ad7d860d100680
-  languageName: node
-  linkType: hard
-
-"google-auth-library@npm:^9.11.0":
-  version: 9.15.1
-  resolution: "google-auth-library@npm:9.15.1"
-  dependencies:
-    base64-js: "npm:^1.3.0"
-    ecdsa-sig-formatter: "npm:^1.0.11"
-    gaxios: "npm:^6.1.1"
-    gcp-metadata: "npm:^6.1.0"
-    gtoken: "npm:^7.0.0"
-    jws: "npm:^4.0.0"
-  checksum: 10c0/6eef36d9a9cb7decd11e920ee892579261c6390104b3b24d3e0f3889096673189fe2ed0ee43fd563710e2560de98e63ad5aa4967b91e7f4e69074a422d5f7b65
-  languageName: node
-  linkType: hard
-
-"google-gax@npm:^5.0.5":
-  version: 5.0.8
-  resolution: "google-gax@npm:5.0.8"
+"google-gax@npm:^6.0.0, google-gax@npm:^6.18.1":
+  version: 6.18.1
+  resolution: "google-gax@npm:6.18.1"
   dependencies:
     "@grpc/grpc-js": "npm:^1.12.6"
     "@grpc/proto-loader": "npm:^0.8.0"
+    "@opentelemetry/api": "npm:^1.9.0"
     duplexify: "npm:^4.1.3"
-    google-auth-library: "npm:10.5.0"
-    google-logging-utils: "npm:1.1.3"
+    google-auth-library: "npm:^11.3.1"
+    google-logging-utils: "npm:^2.3.0"
     node-fetch: "npm:^3.3.2"
     object-hash: "npm:^3.0.0"
-    proto3-json-serializer: "npm:3.0.4"
+    proto3-json-serializer: "npm:^4.1.0"
     protobufjs: "npm:^7.5.4"
-    retry-request: "npm:^8.0.2"
-    rimraf: "npm:^5.0.1"
-  checksum: 10c0/dbeed0a959c7628393888e2b6da19767e265b803b19f92b5c35b3e776c123e359673da8b832387958012c70956c01f5bb8b19468405531cb7e2dd9aa28088fb7
+    retry-request: "npm:^9.1.0"
+  checksum: 10c0/b6021393779e5930cf13fd2f51bd2f338f17466aa73481ecda23d8e3be28507a79fe455ce42dee6eabc269fa07d4c4980121646896485d30d479900efff2b593
   languageName: node
   linkType: hard
 
-"google-logging-utils@npm:1.1.3":
-  version: 1.1.3
-  resolution: "google-logging-utils@npm:1.1.3"
-  checksum: 10c0/e65201c7e96543bd1423b9324013736646b9eed60941e0bfa47b9bfd146d2f09cf3df1c99ca60b7d80a726075263ead049ee72de53372cb8458c3bc55c2c1e59
+"google-logging-utils@npm:^2.1.0, google-logging-utils@npm:^2.3.0":
+  version: 2.4.0
+  resolution: "google-logging-utils@npm:2.4.0"
+  checksum: 10c0/d64c3e5f27b973d544cfa79a517c1041067ee9ed5ea766b8e93dc9d524ce704a0f194fa9b5a053e1a1cb4dd4eb3bbed049ac0602a212c597f762691f82a805a4
   languageName: node
   linkType: hard
 
-"google-logging-utils@npm:^0.0.2":
-  version: 0.0.2
-  resolution: "google-logging-utils@npm:0.0.2"
-  checksum: 10c0/9a4bbd470dd101c77405e450fffca8592d1d7114f245a121288d04a957aca08c9dea2dd1a871effe71e41540d1bb0494731a0b0f6fea4358e77f06645e4268c1
-  languageName: node
-  linkType: hard
-
-"google-logging-utils@npm:^1.0.0":
-  version: 1.2.0
-  resolution: "google-logging-utils@npm:1.2.0"
-  checksum: 10c0/a5bceaa13ef6ed7e84a4dd96d8acb5ca895c7777a35629921096c53b1740518d3a8aa35d808697488ecf0416f2e72d462148ecbbbec34a805b5eacc136171a53
-  languageName: node
-  linkType: hard
-
-"googleapis-common@npm:^8.0.2-rc.0":
-  version: 8.0.3
-  resolution: "googleapis-common@npm:8.0.3"
+"googleapis-common@npm:^9.0.0":
+  version: 9.4.2
+  resolution: "googleapis-common@npm:9.4.2"
   dependencies:
     extend: "npm:^3.0.2"
-    gaxios: "npm:7.1.3"
-    google-auth-library: "npm:10.5.0"
-    google-logging-utils: "npm:1.1.3"
-    qs: "npm:^6.7.0"
+    gaxios: "npm:^8.3.1"
+    google-auth-library: "npm:^11.3.1"
+    google-logging-utils: "npm:^2.1.0"
+    qs: "npm:^6.16.1"
     url-template: "npm:^2.0.8"
-  checksum: 10c0/8cda8ab8c300fc63fcabfd3b9ca35529dcbd9bdb9106db6bc460e33541d5bcd8f62b7051ae15129f98cddcddc964c35e59c671523a1eb5da8edf4c88a4cf3326
+  checksum: 10c0/994e8303334182c5618bb4feb097c6cdad6bd2a8c2df841545144262f79e56212f9fabb3f07aa00d7b3cbf476049fb17fe2d564431c8e14ba3bd585b10fec695
   languageName: node
   linkType: hard
 
@@ -4148,26 +4073,6 @@ __metadata:
     section-matter: "npm:^1.0.0"
     strip-bom-string: "npm:^1.0.0"
   checksum: 10c0/e38489906dad4f162ca01e0dcbdbed96d1a53740cef446b9bf76d80bec66fa799af07776a18077aee642346c5e1365ed95e4c91854a12bf40ba0d4fb43a625a6
-  languageName: node
-  linkType: hard
-
-"gtoken@npm:^7.0.0":
-  version: 7.1.0
-  resolution: "gtoken@npm:7.1.0"
-  dependencies:
-    gaxios: "npm:^6.0.0"
-    jws: "npm:^4.0.0"
-  checksum: 10c0/0a3dcacb1a3c4578abe1ee01c7d0bf20bffe8ded3ee73fc58885d53c00f6eb43b4e1372ff179f0da3ed5cfebd5b7c6ab8ae2776f1787e90d943691b4fe57c716
-  languageName: node
-  linkType: hard
-
-"gtoken@npm:^8.0.0":
-  version: 8.0.0
-  resolution: "gtoken@npm:8.0.0"
-  dependencies:
-    gaxios: "npm:^7.0.0"
-    jws: "npm:^4.0.0"
-  checksum: 10c0/058538e5bbe081d30ada5f1fd34d3a8194357c2e6ecbf7c8a98daeefbf13f7e06c15649c7dace6a1d4cc3bc6dc5483bd484d6d7adc5852021896d7c05c439f37
   languageName: node
   linkType: hard
 
@@ -4307,16 +4212,6 @@ __metadata:
     statuses: "npm:~2.0.2"
     toidentifier: "npm:~1.0.1"
   checksum: 10c0/fb38906cef4f5c83952d97661fe14dc156cb59fe54812a42cd448fa57b5c5dfcb38a40a916957737bd6b87aab257c0648d63eb5b6a9ca9f548e105b6072712d4
-  languageName: node
-  linkType: hard
-
-"http-proxy-agent@npm:^7.0.0":
-  version: 7.0.2
-  resolution: "http-proxy-agent@npm:7.0.2"
-  dependencies:
-    agent-base: "npm:^7.1.0"
-    debug: "npm:^4.3.4"
-  checksum: 10c0/4207b06a4580fb85dd6dff521f0abf6db517489e70863dca1a0291daa7f2d3d2d6015a57bd702af068ea5cf9f1f6ff72314f5f5b4228d299c0904135d2aef921
   languageName: node
   linkType: hard
 
@@ -4575,13 +4470,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"isarray@npm:0.0.1":
-  version: 0.0.1
-  resolution: "isarray@npm:0.0.1"
-  checksum: 10c0/ed1e62da617f71fe348907c71743b5ed550448b455f8d269f89a7c7ddb8ae6e962de3dab6a74a237b06f5eb7f6ece7a45ada8ce96d87fe972926530f91ae3311
-  languageName: node
-  linkType: hard
-
 "isarray@npm:~1.0.0":
   version: 1.0.0
   resolution: "isarray@npm:1.0.0"
@@ -4639,17 +4527,6 @@ __metadata:
   version: 1.4.0
   resolution: "jju@npm:1.4.0"
   checksum: 10c0/f3f444557e4364cfc06b1abf8331bf3778b26c0c8552ca54429bc0092652172fdea26cbffe33e1017b303d5aa506f7ede8571857400efe459cb7439180e2acad
-  languageName: node
-  linkType: hard
-
-"join-path@npm:^1.1.1":
-  version: 1.1.1
-  resolution: "join-path@npm:1.1.1"
-  dependencies:
-    as-array: "npm:^2.0.0"
-    url-join: "npm:0.0.1"
-    valid-url: "npm:^1"
-  checksum: 10c0/16b3e1a97e4fe18406ff069df5b11c262ebb06c3ffa2accb25f71721fc8aefbfbf3e6bf94b9b1c58639b80d9046d5eb4c2e6bdc26c9d8d9d605003061e29ab6f
   languageName: node
   linkType: hard
 
@@ -4961,13 +4838,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lodash._objecttypes@npm:~2.4.1":
-  version: 2.4.1
-  resolution: "lodash._objecttypes@npm:2.4.1"
-  checksum: 10c0/edb72879107c6072d67aa733eebf534c67a1963118f961e18d46834ed33e1d58f11b491b1709f1217cc1b8d4ca5336618ed3994f4f7d89dbd4cef5cc11d7bf73
-  languageName: node
-  linkType: hard
-
 "lodash.camelcase@npm:^4.3.0":
   version: 4.3.0
   resolution: "lodash.camelcase@npm:4.3.0"
@@ -5003,15 +4873,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lodash.isobject@npm:^2.4.1":
-  version: 2.4.1
-  resolution: "lodash.isobject@npm:2.4.1"
-  dependencies:
-    lodash._objecttypes: "npm:~2.4.1"
-  checksum: 10c0/836a7567947bb01c054bdf4f1c8cc533d5dd053362368f16e5e5cdd1c5cfcf0ff219929e911b671cd9ae536f48318e41abb13a3557e5ec33fd400e262cf58792
-  languageName: node
-  linkType: hard
-
 "lodash.isplainobject@npm:^4.0.6":
   version: 4.0.6
   resolution: "lodash.isplainobject@npm:4.0.6"
@@ -5040,7 +4901,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lodash@npm:^4.17.10, lodash@npm:^4.17.11, lodash@npm:^4.17.15, lodash@npm:^4.17.19, lodash@npm:^4.18.0":
+"lodash@npm:^4.17.11, lodash@npm:^4.17.15, lodash@npm:^4.18.0":
   version: 4.18.1
   resolution: "lodash@npm:4.18.1"
   checksum: 10c0/757228fc68805c59789e82185135cf85f05d0b2d3d54631d680ca79ec21944ec8314d4533639a14b8bcfbd97a517e78960933041a5af17ecb693ec6eecb99a27
@@ -5071,7 +4932,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"long@npm:^5.0.0, long@npm:^5.3.2":
+"long@npm:^5.0.0, long@npm:^5.3.1, long@npm:^5.3.2":
   version: 5.3.2
   resolution: "long@npm:5.3.2"
   checksum: 10c0/7130fe1cbce2dca06734b35b70d380ca3f70271c7f8852c922a7c62c86c4e35f0c39290565eca7133c625908d40e126ac57c02b1b1a4636b9457d77e1e60b981
@@ -5363,6 +5224,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"minimatch@npm:^11.0.10":
+  version: 11.0.20
+  resolution: "minimatch@npm:11.0.20"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
+    brace-expansion: "npm:^5.0.12"
+  checksum: 10c0/5dd7207895d94ba36e14f704d8e4429cdaebaccb6f924172d1eb0c0d4e6593cae7215a012070b1feb716b2983bdc7de93fcb016918cac1b420e532146ab9ba2f
+  languageName: node
+  linkType: hard
+
 "minimatch@npm:^11.0.8":
   version: 11.0.12
   resolution: "minimatch@npm:11.0.12"
@@ -5391,15 +5262,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^6.1.6":
-  version: 6.2.3
-  resolution: "minimatch@npm:6.2.3"
-  dependencies:
-    brace-expansion: "npm:^2.0.1"
-  checksum: 10c0/c3490c52588183770f77a3924a1e9c6c6e34938f750670cd524e073f3f5698423b2004b2883262e46648448bc3a52249121d85d795f86bb4122e3a595169d61e
-  languageName: node
-  linkType: hard
-
 "minimatch@npm:^9.0.4":
   version: 9.0.9
   resolution: "minimatch@npm:9.0.9"
@@ -5416,19 +5278,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minipass@npm:^5.0.0 || ^6.0.2 || ^7.0.0, minipass@npm:^7.0.4, minipass@npm:^7.1.2, minipass@npm:^7.1.3":
+"minipass@npm:^5.0.0 || ^6.0.2 || ^7.0.0, minipass@npm:^7.1.2, minipass@npm:^7.1.3":
   version: 7.1.3
   resolution: "minipass@npm:7.1.3"
   checksum: 10c0/539da88daca16533211ea5a9ee98dc62ff5742f531f54640dd34429e621955e91cc280a91a776026264b7f9f6735947629f920944e9c1558369e8bf22eb33fbb
-  languageName: node
-  linkType: hard
-
-"minizlib@npm:^3.1.0":
-  version: 3.1.0
-  resolution: "minizlib@npm:3.1.0"
-  dependencies:
-    minipass: "npm:^7.1.2"
-  checksum: 10c0/5aad75ab0090b8266069c9aabe582c021ae53eb33c6c691054a13a45db3b4f91a7fb1bd79151e6b4e9e9a86727b522527c0a06ec7d45206b745d54cd3097bcec
   languageName: node
   linkType: hard
 
@@ -5622,7 +5475,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-fetch@npm:^2.6.1, node-fetch@npm:^2.6.7, node-fetch@npm:^2.6.9":
+"node-fetch@npm:^2.6.1, node-fetch@npm:^2.6.7":
   version: 2.7.0
   resolution: "node-fetch@npm:2.7.0"
   dependencies:
@@ -5827,10 +5680,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"p-throttle@npm:^7.0.0":
-  version: 7.0.0
-  resolution: "p-throttle@npm:7.0.0"
-  checksum: 10c0/7a9ca80826808b3d7f946369fc17a0ba020064c1bda9a5dfa74d2c9713f896576cdc4872bd61091ef2950d6a84072cac672bb1eb88a8b6a0c9e348d030623fc1
+"p-throttle@npm:^8.1.1":
+  version: 8.1.1
+  resolution: "p-throttle@npm:8.1.1"
+  checksum: 10c0/db2cdb9e3dc1f1ef905d05a537ca6868812fc4f36c7e2d63941b0e5e08721bcb5f2a47db5ec210ed19351ce6cd6529511bf568c3686fd6287e56decae5c04c7f
   languageName: node
   linkType: hard
 
@@ -5947,15 +5800,6 @@ __metadata:
     lru-cache: "npm:^11.0.0"
     minipass: "npm:^7.1.2"
   checksum: 10c0/e8e932f7cc2406af6111528bead805a986cc01a572af3918f6ab167b467eb544dbd6f7fbdcf47460e6f4e80b4add5fa399ab341c65ca068f030f97ca63bc0ed0
-  languageName: node
-  linkType: hard
-
-"path-to-regexp@npm:^1.9.0":
-  version: 1.9.0
-  resolution: "path-to-regexp@npm:1.9.0"
-  dependencies:
-    isarray: "npm:0.0.1"
-  checksum: 10c0/de9ddb01b84d9c2c8e2bed18630d8d039e2d6f60a6538595750fa08c7a6482512257464c8da50616f266ab2cdd2428387e85f3b089e4c3f25d0c537e898a0751
   languageName: node
   linkType: hard
 
@@ -6207,16 +6051,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"proto3-json-serializer@npm:3.0.4":
-  version: 3.0.4
-  resolution: "proto3-json-serializer@npm:3.0.4"
+"proto3-json-serializer@npm:^4.1.0":
+  version: 4.2.0
+  resolution: "proto3-json-serializer@npm:4.2.0"
   dependencies:
-    protobufjs: "npm:^7.4.0"
-  checksum: 10c0/59150d5e6b396e00c0374e71eb4ebd6f33acd4212c0ad2acdda12181b08f923b733559d74ad78455085223efe24168d4d42887a8b8f15f7663f20debe5796081
+    protobufjs: "npm:^7.5.4"
+  checksum: 10c0/bddf2c5fbad5f62bf2b7498f0c7112641c9ba58474e1709a65f85cd7a19d808b33e32e8b00e7d0a4cfc819e07639f0e3c19f19423fdb34532370afe9cb2867a6
   languageName: node
   linkType: hard
 
-"protobufjs@npm:^7.4.0, protobufjs@npm:^7.5.3, protobufjs@npm:^7.5.4":
+"protobufjs@npm:^7.5.3, protobufjs@npm:^7.5.4":
   version: 7.6.6
   resolution: "protobufjs@npm:7.6.6"
   dependencies:
@@ -6261,7 +6105,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"qs@npm:^6.16.0, qs@npm:^6.16.1, qs@npm:^6.6.0, qs@npm:^6.7.0":
+"qs@npm:^6.16.0, qs@npm:^6.16.1, qs@npm:^6.6.0":
   version: 6.17.2
   resolution: "qs@npm:6.17.2"
   dependencies:
@@ -6350,7 +6194,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"re2@npm:^1.17.7":
+"re2@npm:^1.26.1":
   version: 1.27.2
   resolution: "re2@npm:1.27.2"
   dependencies:
@@ -6508,13 +6352,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"retry-request@npm:^8.0.2":
-  version: 8.0.4
-  resolution: "retry-request@npm:8.0.4"
+"retry-request@npm:^9.1.0":
+  version: 9.2.0
+  resolution: "retry-request@npm:9.2.0"
   dependencies:
     extend: "npm:^3.0.2"
-    teeny-request: "npm:^10.0.0"
-  checksum: 10c0/b215cb986c30e12fccd163f819cd8c185344387ef6c5e55ef1d20e23b72f619dde6506c1cfd89d94b0bbba56658ea621ad6be769acedb43ef11710eeccf7758f
+  checksum: 10c0/c6538ff6e17680215653256c8bbb8aeefaac7e15c8e8479448525b4ea93c76028ac55091d23185dcfdcb9730966c8d7c00cdd061dd2a36c6ff45d701dbfd9a19
   languageName: node
   linkType: hard
 
@@ -6522,17 +6365,6 @@ __metadata:
   version: 0.13.1
   resolution: "retry@npm:0.13.1"
   checksum: 10c0/9ae822ee19db2163497e074ea919780b1efa00431d197c7afdb950e42bf109196774b92a49fc9821f0b8b328a98eea6017410bfc5e8a0fc19c85c6d11adb3772
-  languageName: node
-  linkType: hard
-
-"rimraf@npm:^5.0.1":
-  version: 5.0.10
-  resolution: "rimraf@npm:5.0.10"
-  dependencies:
-    glob: "npm:^10.3.7"
-  bin:
-    rimraf: dist/esm/bin.mjs
-  checksum: 10c0/7da4fd0e15118ee05b918359462cfa1e7fe4b1228c7765195a45b55576e8c15b95db513b8466ec89129666f4af45ad978a3057a02139afba1a63512a2d9644cc
   languageName: node
   linkType: hard
 
@@ -6545,7 +6377,7 @@ __metadata:
     "@types/node": "npm:^26.6.12"
     "@types/react": "npm:^19.3.3"
     "@types/react-dom": "npm:^19.3.0"
-    firebase-tools: "npm:^15.39.0"
+    firebase-tools: "npm:^16.0.0"
     gray-matter: "npm:^4.0.3"
     next: "npm:^16.5.1"
     postcss: "npm:^8.5.35"
@@ -7009,15 +6841,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stream-events@npm:^1.0.5":
-  version: 1.0.5
-  resolution: "stream-events@npm:1.0.5"
-  dependencies:
-    stubs: "npm:^3.0.0"
-  checksum: 10c0/5d235a5799a483e94ea8829526fe9d95d76460032d5e78555fe4f801949ac6a27ea2212e4e0827c55f78726b3242701768adf2d33789465f51b31ed8ebd6b086
-  languageName: node
-  linkType: hard
-
 "stream-json@npm:^3.7.0":
   version: 3.9.0
   resolution: "stream-json@npm:3.9.0"
@@ -7134,13 +6957,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stubs@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "stubs@npm:3.0.0"
-  checksum: 10c0/841a4ab8c76795d34aefe129185763b55fbf2e4693208215627caea4dd62e1299423dcd96f708d3128e3dfa0e669bae2cb912e6e906d7d81eaf6493196570923
-  languageName: node
-  linkType: hard
-
 "styled-jsx@npm:5.1.6":
   version: 5.1.6
   resolution: "styled-jsx@npm:5.1.6"
@@ -7157,26 +6973,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"superstatic@npm:^10.0.0":
-  version: 10.0.0
-  resolution: "superstatic@npm:10.0.0"
+"superstatic@npm:^12.0.0":
+  version: 12.0.0
+  resolution: "superstatic@npm:12.0.0"
   dependencies:
+    "@types/connect": "npm:^3.4.35"
     basic-auth-connect: "npm:^1.1.0"
-    commander: "npm:^10.0.0"
+    commander: "npm:^15.1.0"
     compression: "npm:^1.7.0"
     connect: "npm:^3.7.0"
     destroy: "npm:^1.0.4"
-    glob-slasher: "npm:^1.0.1"
     is-url: "npm:^1.2.2"
-    join-path: "npm:^1.1.1"
-    lodash: "npm:^4.17.19"
-    mime-types: "npm:^2.1.35"
-    minimatch: "npm:^6.1.6"
+    mime-types: "npm:^3.0.2"
+    minimatch: "npm:^11.0.10"
     morgan: "npm:^1.8.2"
     on-finished: "npm:^2.2.0"
     on-headers: "npm:^1.0.0"
-    path-to-regexp: "npm:^1.9.0"
-    re2: "npm:^1.17.7"
+    re2: "npm:^1.26.1"
     router: "npm:^2.0.0"
     update-notifier-cjs: "npm:^5.1.6"
   dependenciesMeta:
@@ -7184,7 +6997,7 @@ __metadata:
       optional: true
   bin:
     superstatic: lib/bin/server.js
-  checksum: 10c0/af83480c2b46e8b6098791a327c1520a8a2813dfc624ac29d91fa08d60019f257b400f1af5152d8d8d63fb5267ce58c1e2a5dca143b04f4ec5d2f686a2b51aff
+  checksum: 10c0/fd061743b16f3f42168961f7b5fe24803c46ec324e536d4d45aa0403edb41ba72f277b4f19021be806b8b0281e6389eb5fc190eecc9a6accc781829ac1e5b45c
   languageName: node
   linkType: hard
 
@@ -7233,23 +7046,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:^7.5.21":
-  version: 7.5.24
-  resolution: "tar@npm:7.5.24"
-  dependencies:
-    "@isaacs/fs-minipass": "npm:^4.0.0"
-    chownr: "npm:^3.0.0"
-    minipass: "npm:^7.1.2"
-    minizlib: "npm:^3.1.0"
-    yallist: "npm:^5.0.0"
-  checksum: 10c0/6e9b955e6af05fdabf0400cd166f45795c7595657906a9afb1a86fe94a491936e1a7c1d068ec9ab8145db0fea66f0294db0a23f2e0183124d110df450f154275
-  languageName: node
-  linkType: hard
-
 "tar@npm:^8.0.2":
   version: 8.1.7
   resolution: "tar@npm:8.1.7"
   checksum: 10c0/58a86ff76dc84a473b10fda1b42e1c52cf7813e48740ae864fe0468946f02cdab782a6cd1915d421b3a1ab23b3248bf62915ebcf22a843d50c17a8c4f117aa66
+  languageName: node
+  linkType: hard
+
+"tar@npm:^8.1.2":
+  version: 8.1.12
+  resolution: "tar@npm:8.1.12"
+  checksum: 10c0/1468caaa2414da3e98290f83872dc4c45823a0c930a8509938ef5a836e43f2f267488ad319f5dc641615c555b93970fc77ad6dd23710d92238e1df0bf011febf
   languageName: node
   linkType: hard
 
@@ -7260,18 +7067,6 @@ __metadata:
     debug: "npm:4.3.1"
     is2: "npm:2.0.1"
   checksum: 10c0/23a330e9f59fb6e2dffe67263d518ac31566632092a5b78394add56bd3706f63a80851dea4f519eb3689051b0bfa6d23b0ff52798f1b56f75b3b0dbf1b589885
-  languageName: node
-  linkType: hard
-
-"teeny-request@npm:^10.0.0":
-  version: 10.1.4
-  resolution: "teeny-request@npm:10.1.4"
-  dependencies:
-    http-proxy-agent: "npm:^7.0.0"
-    https-proxy-agent: "npm:^7.0.1"
-    node-fetch: "npm:^3.3.2"
-    stream-events: "npm:^1.0.5"
-  checksum: 10c0/18b5228feff52a011f601a394bb65f3f2b66e3818618b78de1df80761506e359f4252328f6672763804414041a383ea5a31cc8ccd6dc258c170eb1eaa52c5822
   languageName: node
   linkType: hard
 
@@ -7346,15 +7141,6 @@ __metadata:
   version: 1.0.1
   resolution: "toidentifier@npm:1.0.1"
   checksum: 10c0/93937279934bd66cc3270016dd8d0afec14fb7c94a05c72dc57321f8bd1fa97e5bea6d1f7c89e728d077ca31ea125b78320a616a6c6cd0e6b9cb94cb864381c1
-  languageName: node
-  linkType: hard
-
-"toxic@npm:^1.0.0":
-  version: 1.0.1
-  resolution: "toxic@npm:1.0.1"
-  dependencies:
-    lodash: "npm:^4.17.10"
-  checksum: 10c0/c741731885ffc75e8f955899fb378c1fafde71ea3556d4526a2357d82639066d5ab01d54d10d3d099ec9886649be7a500ac51e50439cf8feda95b2ecffaad839
   languageName: node
   linkType: hard
 
@@ -7725,13 +7511,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"url-join@npm:0.0.1":
-  version: 0.0.1
-  resolution: "url-join@npm:0.0.1"
-  checksum: 10c0/2d45954bd78dfa12d4de1bfb7fe4fedb3bfa8ac12eadc0c3171078bf54b1bbb31999b996d4d23553e9da95a0e047574486733842f679c51d04965e189c5a6840
-  languageName: node
-  linkType: hard
-
 "url-template@npm:^2.0.8":
   version: 2.0.8
   resolution: "url-template@npm:2.0.8"
@@ -7750,22 +7529,6 @@ __metadata:
   version: 1.0.1
   resolution: "utils-merge@npm:1.0.1"
   checksum: 10c0/02ba649de1b7ca8854bfe20a82f1dfbdda3fb57a22ab4a8972a63a34553cf7aa51bc9081cf7e001b035b88186d23689d69e71b510e610a09a4c66f68aa95b672
-  languageName: node
-  linkType: hard
-
-"uuid@npm:^9.0.1":
-  version: 9.0.1
-  resolution: "uuid@npm:9.0.1"
-  bin:
-    uuid: dist/bin/uuid
-  checksum: 10c0/1607dd32ac7fc22f2d8f77051e6a64845c9bce5cd3dd8aa0070c074ec73e666a1f63c7b4e0f4bf2bc8b9d59dc85a15e17807446d9d2b17c8485fbc2147b27f9b
-  languageName: node
-  linkType: hard
-
-"valid-url@npm:^1":
-  version: 1.0.9
-  resolution: "valid-url@npm:1.0.9"
-  checksum: 10c0/3995e65f9942dbcb1621754c0f9790335cec61e9e9310c0a809e9ae0e2ae91bb7fc6a471fba788e979db0418d9806639f681ecebacc869bc8c3de88efa562ee6
   languageName: node
   linkType: hard
 
@@ -7998,13 +7761,6 @@ __metadata:
   version: 5.0.8
   resolution: "y18n@npm:5.0.8"
   checksum: 10c0/4df2842c36e468590c3691c894bc9cdbac41f520566e76e24f59401ba7d8b4811eb1e34524d57e54bc6d864bcb66baab7ffd9ca42bf1eda596618f9162b91249
-  languageName: node
-  linkType: hard
-
-"yallist@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "yallist@npm:5.0.0"
-  checksum: 10c0/a499c81ce6d4a1d260d4ea0f6d49ab4da09681e32c3f0472dee16667ed69d01dae63a3b81745a24bd78476ec4fcf856114cb4896ace738e01da34b2c42235416
   languageName: node
   linkType: hard
 
