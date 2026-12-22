@@ -28,7 +28,7 @@
     "@types/react-dom": "^19.3.0",
     "firebase-tools": "^15.39.0",
     "postcss": "^8.5.35",
-    "satori": "^0.64.3",
+    "satori": "^0.67.0",
     "tailwindcss": "^4.3.5"
   },
   "packageManager": "yarn@4.19.0"
