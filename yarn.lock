@@ -6616,8 +6616,8 @@ __metadata:
   linkType: hard
 
 "satori@npm:^0.67.0":
-  version: 0.67.1
-  resolution: "satori@npm:0.67.1"
+  version: 0.67.2
+  resolution: "satori@npm:0.67.2"
   dependencies:
     "@shuding/opentype.js": "npm:1.4.0-beta.0"
     css-background-parser: "npm:^0.1.0"
@@ -6629,7 +6629,7 @@ __metadata:
     linebreak: "npm:^1.1.0"
     parse-css-color: "npm:^0.2.1"
     postcss-value-parser: "npm:^4.2.0"
-  checksum: 10c0/b9af68ee9f64c30ba7211f90ce92cde852639a440e506bec5dac0251b2b4e55e4169fed5ac145de97cf267b489454312ac09f1714c04289efe052280aed12513
+  checksum: 10c0/cfbb0c9266205ced4f792cc93764f506c9c52f8a06aa1990dc634f6f189d3165d822fe3c67f6d376abc68187c1f2925f95e5f85e456691f935dc293bfd50b4a3
   languageName: node
   linkType: hard
 
